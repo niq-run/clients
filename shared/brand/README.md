@@ -8,10 +8,18 @@ checkout to build.
 |---|---|
 | `SometypeMono-Logo.woff2` | the WebUI's logo font subset (woff2, web) |
 | `SometypeMonoLogo.ttf` | the same subset as TTF, for AppKit/CoreText |
-| `niq_logo.svg` | the app icon, dark background |
-| `niq_logo_reverse.svg` | the app icon, light background |
+| `niq_logo.svg` | the wordmark, dark background |
+| `niq_logo_reverse.svg` | the wordmark, light background |
 | `pin.svg` / `pinw.svg` | the small "pin" pattern mark (dark / light) |
-| `AppIcon.icns` | the macOS bundle icon built from the logo |
+| `niq_icon.svg` | the app icon source: the three-cube mark on a graded blue field |
+| `AppIcon.icns` | the macOS bundle icon, built from `niq_icon.svg` |
+
+## The app icon
+
+The icon is the three-cube mark on `#3C78B4`, graded `#87B9EA` → `#3C78B4`
+top to bottom. `niq_icon.svg` is the source; `AppIcon.icns` carries the ten
+sizes macOS wants (16 → 512@2x). The artwork is square and **not** rounded —
+macOS masks app icons itself.
 
 ## The wordmark
 

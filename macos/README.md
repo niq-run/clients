@@ -148,7 +148,7 @@ for content and chrome (blocks, chips, tables, the composer panel) and uses
 - A native @-mention popup inside the editor and scroll-to-quoted-message.
 - The provider *visual* form (JSON editing covers the write path today), program
   sub-content editing, folder drops, worker “send event” form.
-- Distribution: universal / zip validation, release notes, icon pass.
+- Distribution: universal / zip validation, release notes.
 
 > **Reminder to the human (kept here so it isn't forgotten):** once this version
 > is where you want it, install full Xcode and finish the *proper* setup — then
