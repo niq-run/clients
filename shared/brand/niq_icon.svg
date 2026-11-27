@@ -1,20 +1,12 @@
 <svg width="3500" height="3500" viewBox="0 0 3500 3500" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="3500" height="3500" fill="#3C78B4"/>
-<rect width="3500" height="3500" fill="url(#paint0_linear_2807_2)"/>
-<path d="M1215.53 1696.8L1681.06 1938.98L1215.53 2181.16L749.999 1938.98L1215.53 1696.8Z" fill="white" stroke-width="5" stroke="#3C78B4"/>
-<path d="M749.999 1938.98L1215.53 2181.16V2750L749.999 2507.82V1938.98Z" fill="#D4E0ED" stroke-width="5" stroke="#3C78B4"/>
-<path d="M1681.06 1938.98L1215.53 2181.16V2750L1681.06 2507.82V1938.98Z" fill="#B6C6D7" stroke-width="5" stroke="#3C78B4"/>
-<path d="M2284.47 1696.8L2750 1938.98L2284.47 2181.16L1818.94 1938.98L2284.47 1696.8Z" fill="white" stroke-width="5" stroke="#3C78B4"/>
-<path d="M1818.94 1938.98L2284.47 2181.16V2750L1818.94 2507.82V1938.98Z" fill="#D4E0ED" stroke-width="5" stroke="#3C78B4"/>
-<path d="M2750 1938.98L2284.47 2181.16V2750L2750 2507.82V1938.98Z" fill="#B6C6D7" stroke-width="5" stroke="#3C78B4"/>
-<path d="M1750 750L2215.53 992.178L1750 1234.36L1284.47 992.178L1750 750Z" fill="white" stroke-width="5" stroke="#3C78B4"/>
-<path d="M1284.47 992.18L1750 1234.36V1803.19L1284.47 1561.02V992.18Z" fill="#D4E0ED" stroke-width="5" stroke="#3C78B4"/>
-<path d="M2215.53 992.18L1750 1234.36V1803.19L2215.53 1561.02V992.18Z" fill="#B6C6D7" stroke-width="5" stroke="#3C78B4"/>
-<defs>
-<linearGradient id="paint0_linear_2807_2" x1="1750" y1="0" x2="1750" y2="3500" gradientUnits="userSpaceOnUse">
-<stop stop-color="#87B9EA"/>
-<stop offset="0.281655" stop-color="#6298CF"/>
-<stop offset="1" stop-color="#3C78B4"/>
-</linearGradient>
-</defs>
+<rect width="3500" height="3500" fill="black"/>
+<path d="M1215.53 1696.8L1681.06 1938.98L1215.53 2181.16L749.999 1938.98L1215.53 1696.8Z" fill="white"/>
+<path d="M749.999 1938.98L1215.53 2181.16V2750L749.999 2507.82V1938.98Z" fill="#DFDFDF"/>
+<path d="M1681.06 1938.98L1215.53 2181.16V2750L1681.06 2507.82V1938.98Z" fill="#C4C4C4"/>
+<path d="M2284.47 1696.8L2750 1938.98L2284.47 2181.16L1818.94 1938.98L2284.47 1696.8Z" fill="white"/>
+<path d="M1818.94 1938.98L2284.47 2181.16V2750L1818.94 2507.82V1938.98Z" fill="#DFDFDF"/>
+<path d="M2750 1938.98L2284.47 2181.16V2750L2750 2507.82V1938.98Z" fill="#C4C4C4"/>
+<path d="M1750 750L2215.53 992.178L1750 1234.36L1284.47 992.178L1750 750Z" fill="white"/>
+<path d="M1284.47 992.18L1750 1234.36V1803.19L1284.47 1561.02V992.18Z" fill="#DFDFDF"/>
+<path d="M2215.53 992.18L1750 1234.36V1803.19L2215.53 1561.02V992.18Z" fill="#C4C4C4"/>
 </svg>
