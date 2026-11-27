@@ -17,9 +17,15 @@ checkout to build.
 ## The app icon
 
 The icon is the three-cube mark on black: white top faces, `#DFDFDF` left and
-`#C4C4C4` right, no outline. `niq_icon.svg` is the source; `AppIcon.icns`
-carries the ten sizes macOS wants (16 → 512@2x). The artwork is square and
-**not** rounded — macOS masks app icons itself.
+`#C4C4C4` right, no outline. `niq_icon.svg` is the source.
+
+`AppIcon.icns` carries the ten sizes macOS wants (16 → 512@2x), drawn as a
+full-bleed squircle: the tile touches all four edges and only the corners are
+transparent (radius ≈ 22% of the canvas). Keep it that way — a flat *opaque*
+square makes macOS 26+ composite the art onto its own light plate and shrink it,
+which reads as an icon that does not fill its tile. (macOS still insets and
+plates the artwork at 16–32 px: that is the system's own treatment for legacy
+`.icns` icons and is not something the file can avoid.)
 
 ## The wordmark
 
