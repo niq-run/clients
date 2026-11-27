@@ -16,8 +16,8 @@ checkout to build.
 
 ## The app icon
 
-The icon is the three-cube mark on black: white top faces, `#DFDFDF` left and
-`#C4C4C4` right, no outline. `niq_icon.svg` is the source.
+The icon is the three-cube mark on black: white top faces, `#CCCCCC` left and
+`#4D4D4D` right, no outline. `niq_icon.svg` is the source.
 
 `AppIcon.icns` carries the ten sizes macOS wants (16 → 512@2x), drawn as a
 full-bleed squircle: the tile touches all four edges and only the corners are
